@@ -6,7 +6,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 2. It is developed for field officers using which they process transactions, keep track of their client’s data, center records, group details, different types of accounts (loan, savings and recurring) of the client, run reports of clients, etc.
 
-## Features
+# Features
 ### Dashboard
 * Search
 > 1. Name
@@ -127,4 +127,31 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 ### Offline mode
 ***
+
+# Navigation and Workflow
+
+### login
+
+* Login to the application using mifos and password as the username and password respectively.
+* Upon clicking login, you will see the passcode screen. You can either enter the passcode or skip this part.
+### dashboard
+* In the dashboard page you can find the search bar,  enter either a name or acc number or external id to search for a client, center etc.
+* In the top left, you can filter out the searches accordingly.
+* Ticking on the Exact match will only show the searches that exactly match the entered string.
+### client
+* In the bottom bar, on clicking the Clients icon, you will see the list of clients created.
+* upon clicking any of the clients there, client details can be found.
+* under the Accounts section, you can see Loan accounts and Savings accounts associated with the client. 
+* upon clicking on any account there, you can see the account summary.
+* In the top right, on clicking the menu icon (3 dots), you can see more options.
+#### Add Loan/savings Account 
+* You can add a loan account by adding necessary details to the text fields.
+* you can do the same to add a savings account.
+#### Charges
+* You can see the charges by clicking it or add a charge by clicking the '+' icon in the top left.
+#### Documents, Identifiers.
+* These pages are structured in a similar fashion to charges.
+
+
+
 
