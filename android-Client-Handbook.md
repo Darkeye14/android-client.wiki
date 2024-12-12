@@ -8,6 +8,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 # Features
 ### [Dashboard](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#dashboard-1)
+![WhatsApp Image 2024-12-12 at 22 45 03_d133d4d6](https://github.com/user-attachments/assets/9b82807c-712e-48c5-8534-ffc0ab7e731a)
+
 * Search
 > 1. Name
 > 2. Account number
@@ -24,6 +26,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 
 ### Client : 
+![WhatsApp Image 2024-12-12 at 22 45 03_6d214c1f](https://github.com/user-attachments/assets/786af4d2-c937-4874-b134-fe88d37ca417)
+
 * Create New Client.
 * Activate Client.
 * Get Client details 
@@ -51,6 +55,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 
 ### Centers:
+![WhatsApp Image 2024-12-12 at 22 45 03_dc3e7e99](https://github.com/user-attachments/assets/809a06ce-11a3-4bcb-b57c-cefa19b6c5bf)
+
 * Create New Center.
 * Activate Center.
 * Get Center details 
@@ -70,6 +76,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 
 ### Groups:
+![WhatsApp Image 2024-12-12 at 22 45 04_1944a78f](https://github.com/user-attachments/assets/b163d808-6685-46d4-b1d1-356036256365)
+
 * Create New Group.
 * Activate Group.
 * Get Group details 
