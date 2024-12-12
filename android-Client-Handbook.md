@@ -25,7 +25,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 ***
 
-### Client : 
+### [Client](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#client) : 
 ![WhatsApp Image 2024-12-12 at 22 45 03_6d214c1f](https://github.com/user-attachments/assets/786af4d2-c937-4874-b134-fe88d37ca417)
 
 * Create New Client.
@@ -37,8 +37,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 > 4. Office
 > 5. Mobile Number
 > 6. Group
-> 7. Loan Accounts
-> 8. Savings Accounts
+> 7. [Loan Accounts](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#add-loansavings-account)
+> 8. [Savings Accounts](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#add-loansavings-account)
 > > 
 
 * Sync All Information of clients
@@ -54,7 +54,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 ***
 
-### Centers:
+### [Centers](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#center):
 ![WhatsApp Image 2024-12-12 at 22 45 03_dc3e7e99](https://github.com/user-attachments/assets/809a06ce-11a3-4bcb-b57c-cefa19b6c5bf)
 
 * Create New Center.
